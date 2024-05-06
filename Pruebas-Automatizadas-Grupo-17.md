@@ -10,7 +10,16 @@ funcionalidades bajos pruebas:
 2. Editar Pagina, Post y Tags.
 3. Borrar Pagina, Post y Tags.
 4. Editar El nombre del sitio Web.
-5. Probar feature, duplicate, changes access de Paginas, Posts y Tags
+5. Probar feature, duplicate, changes access de Paginas, Posts y Tags.
+
+Modificaciones de Estrategias 1 y 2:
+
+1. Para esta entrega se ha realizado modificaciones donde las pruebas a ejecutar de reconocimiento se han sustituido por pruebas E2E con cypress.
+
+3. Se ha añadido una nueva herramienta llamada Kraken por lo que implica una instalación y configuración de la herramienta.
+
+4. No se ha visto impactado la planificación debido a que se sigue tomando los mismo valores para ambas estrategias con respecto a la semana pasada.
+
 
 Escenarios:
 
