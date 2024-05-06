@@ -1,8 +1,10 @@
 Integrantes del grupo 17:
 
-Mauricio Castro
-Martin Flores
-Ángel Camacho
+Mauricio Castro.
+
+Martin Flores.
+``
+Ángel Camacho.
 
 Funcionalidades bajos pruebas:
 
