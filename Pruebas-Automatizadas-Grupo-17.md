@@ -4,7 +4,7 @@ Mauricio Castro
 Martin Flores
 Ángel Camacho
 
-funcionalidades bajos pruebas:
+Funcionalidades bajos pruebas:
 
 1. Creación de Pagina, Post y Tags.
 2. Editar Pagina, Post y Tags.
