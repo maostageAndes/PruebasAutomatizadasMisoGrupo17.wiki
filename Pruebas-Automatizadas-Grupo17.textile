@@ -6,11 +6,28 @@ Martin Flores.
 
 Funcionalidades bajos pruebas:
 
-1. Creación de Pagina, Post y Tags.
-2. Editar Pagina, Post y Tags.
+1. Creación de Pagina, Post y Tags:
+* Verificar que puedas crear páginas, publicaciones y etiquetas con éxito.
+* Verificar que las páginas, publicaciones y etiquetas se guarden correctamente después de la creación.
+
+2. Editar Pagina, Post y Tags:
+* Confirmar que puedas editar el contenido de las páginas, publicaciones y etiquetas
+* Verificar que los cambios realizados se guarden correctamente y se reflejen en la página o publicación.
+
 3. Borrar Pagina, Post y Tags.
+* Probar la capacidad de eliminar páginas, publicaciones y etiquetas de forma efectiva.
+* Verificar que las páginas, publicaciones y etiquetas eliminadas se eliminen correctamente del sistema.
+
 4. Editar El nombre del sitio Web.
+* Confirmar que puedas acceder a la configuración del sitio para editar su nombre.
+* Asegúrate de que los cambios en el nombre del sitio se reflejen correctamente en todas las áreas de la plataforma.
+* Verifica que el nombre del sitio se actualice correctamente en la interfaz de usuario.
+
 5. Probar feature, duplicate, changes access de Paginas, Posts y Tags.
+* Verificar que se puede añadir un feature correctamente a las paginas.
+* Verificar el poder duplicar las páginas y publicaciones para asegurar que la función de duplicación funcione según lo previsto.
+* Verificar que puedes cambiar los permisos de acceso de las páginas, publicaciones y etiquetas según sea necesario y que estos cambios se apliquen 
+  correctamente.
 
 Modificaciones de Estrategias 1 y 2:
 
