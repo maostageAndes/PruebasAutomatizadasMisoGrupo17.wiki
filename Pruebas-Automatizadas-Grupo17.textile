@@ -1,10 +1,20 @@
 Integrantes del grupo 17:
 
-Mauricio Castro.
-Martin Flores.
-Ángel Camacho.
+| Nombre y apellido  | Correo electrónico |
+| Mauricio Castro.  | Content Cell  |
+| Martin Flores.  | Content Cell  |
+| Ángel Camacho.  | am.camachog1@uniandes.edu.co  |
+
 
 Funcionalidades bajos pruebas:
+
+| Funcionalidad  | Detalle |
+| Creación de Pagina  | como usuario logueado quiero poder crear una pagina desde las opciones que tiene ghost  |
+| Creación de Post  | como usuario logueado quiero poder crear un post desde las opciones que tiene ghost  |
+| Creación de Tag  | como usuario logueado quiero poder crear un tag desde las opciones que tiene ghost |
+| Editar de Pagina  | como usuario logueado quiero poder modificar el titulo de una pagina previamente creada  |
+| Editar de Post  | como usuario logueado quiero poder modificar el subtitulo de un post en la pagina ghost  |
+| Editar de Tag  | como usuario logueado quiero poder modificar un el name de un tag en la pagina de ghost  |
 
 1. Creación de Pagina: 
    * como usuario logueado quiero poder crear una pagina desde las opciones que tiene ghost.
