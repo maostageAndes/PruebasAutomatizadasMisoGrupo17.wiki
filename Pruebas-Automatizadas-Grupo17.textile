@@ -1,53 +1,30 @@
-Integrantes del grupo 17:
+- Integrantes del grupo 17:
 
 | Nombre y apellido  | Correo electrónico |
-| Mauricio Castro.  | Content Cell  |
-| Martin Flores.  | Content Cell  |
+| Mauricio Castro.  | m.castror2@uniandes.edu.co  |
+| Martin Flores.  | r.floresa@uniandes.edu.co |
 | Ángel Camacho.  | am.camachog1@uniandes.edu.co  |
 
 
-Funcionalidades bajos pruebas:
+- Funcionalidades bajos pruebas:
 
 | Funcionalidad  | Detalle |
 | Creación de Pagina  | como usuario logueado quiero poder crear una pagina desde las opciones que tiene ghost  |
 | Creación de Post  | como usuario logueado quiero poder crear un post desde las opciones que tiene ghost  |
 | Creación de Tag  | como usuario logueado quiero poder crear un tag desde las opciones que tiene ghost |
-| Editar de Pagina  | como usuario logueado quiero poder modificar el titulo de una pagina previamente creada  |
-| Editar de Post  | como usuario logueado quiero poder modificar el subtitulo de un post en la pagina ghost  |
-| Editar de Tag  | como usuario logueado quiero poder modificar un el name de un tag en la pagina de ghost  |
+| Editar Pagina  | como usuario logueado quiero poder modificar el titulo de una pagina previamente creada  |
+| Editar Post  | como usuario logueado quiero poder modificar el subtitulo de un post en la pagina ghost  |
+| Editar Tag  | como usuario logueado quiero poder modificar un el name de un tag en la pagina de ghost  |
+| Borrar Pagina  | como usuario logueado quiero poder eliminar una pagina previamente creada  |
+| Borrar Post  | como usuario logueado quiero poder eliminar un post en la pagina ghost  |
+| Borrar Tag  | como usuario logueado quiero poder eliminar un tag en la pagina de ghost  |
+| Editar en Sitio Web  | como usuario logueado quiero modificar el nombre desde la pagina de ghost  |
+| Duplicar Pagina  | como usuario logueado quiero poder duplicar una pagina que acabo de crear  |
+| Añadir un estado a la Pagina  | como usuario logueado agregar el estado de "Feature" a una pagina que acabo de crear  |
+| Duplicar Post | como usuario logueado quiero poder duplicar un post que acabo de crear  |
+| Modificar acceso Post | como usuario logueado quiero poder modificar el estado de acceso del que tenia a uno diferente  |
 
-1. Creación de Pagina: 
-   * como usuario logueado quiero poder crear una pagina desde las opciones que tiene ghost.
-
-2. Creación de Post:
-   * como usuario logueado quiero poder crear un post desde las opciones que tiene ghost.
-
-3. Creación de Tag:
-   * como usuario logueado quiero poder crear un tag desde las opciones que tiene ghost.
-
-4. Editar Pagina:
-   * como usuario logueado quiero poder modificar el titulo de una pagina previamente creada.
-
-5. Editar Post:
-   * como usuario logueado quiero poder modificar el subtitulo de un post en la pagina ghost.
-
-6. Editar Tags:
-   * como usuario logueado quiero poder modificar un el name de un tag en la pagina de ghost.
-
-
-3. Borrar Pagina, Post y Tags.
-* Probar la capacidad de eliminar páginas, publicaciones y etiquetas de forma efectiva.
-* Verificar que las páginas, publicaciones y etiquetas eliminadas se eliminen correctamente del sistema.
-
-4. Editar El nombre del sitio Web.
-* Confirmar que puedas acceder a la configuración del sitio para editar su nombre.
-* Asegúrate de que los cambios en el nombre del sitio se reflejen correctamente en todas las áreas de la plataforma.
-* Verifica que el nombre del sitio se actualice correctamente en la interfaz de usuario.
-
-5. Probar feature, duplicate, changes access de Paginas, Posts y Tags.
-
-
-Modificaciones de Estrategias 1 y 2:
+- Modificaciones de Estrategias 1 y 2:
 
 1. Para esta entrega se ha realizado modificaciones donde las pruebas a ejecutar de reconocimiento se han sustituido por pruebas E2E con cypress.
 
@@ -56,7 +33,7 @@ Modificaciones de Estrategias 1 y 2:
 4. No se ha visto impactado la planificación debido a que se sigue tomando los mismo valores para ambas estrategias con respecto a la semana pasada.
 
 
-Escenarios:
+- Escenarios:
 
 Escenario_01
 
