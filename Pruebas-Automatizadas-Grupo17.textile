@@ -328,7 +328,7 @@ Then confirmar que se ha editado el Tag llamado “Alerta2 Editado”
 
 Escenario 14
 
-Scenario: Como usuario quiero borrar un tag  de mi lista de tags
+Scenario: Como usuario quiero borrar un tag "Es14 borrar" de mi lista de tags
 
 Given navegar a la web admin de ghost
 When agregar  mi email en el login page
@@ -336,13 +336,13 @@ And agregar  mi password en el login page
 And hacer click en sign in
 And hacer click en la opción Tags
 And hacer click en new tag
-And agregar el name “Alerta 3”
+And agregar el name “Es14 borrar”
 And hacer click en el botón Save
 And hacer click en el botón Tags
-And hacer click en la opción Tag “Alerta 3”
+And hacer click en la opción Tag “Es14 borrar”
 And hacer click en el botón Delete tag.
 And hacer click en el botón Delete del pop up
-Then confirmar que se ha eliminado el Tag llamado “Alerta 3”
+Then confirmar que se ha eliminado el Tag llamado “Es14 borrar”
 
 Escenario_15
 
