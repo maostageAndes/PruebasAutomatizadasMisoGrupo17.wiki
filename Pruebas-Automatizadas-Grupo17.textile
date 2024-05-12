@@ -109,7 +109,7 @@ And agregar  mi password en el login page
 And hacer click en sign in
 Andhacer click en Pages
 And hacer click en New page
-And agrego el page title "ES05 Ghost page add Feature" para la pagina
+And agrego el page title "ES04 Ghost page add Feature" para la pagina
 And agrebo el page body "contenido ES04" para la pagina
 And hacer click en Publish
 And hacer click en Continue final review
@@ -117,9 +117,9 @@ And hacer click en Publish page, rigth now
 And hacer click en Back to dashboard
 And hacer click en Pages
 And encontrar la pagina "ES05 Ghost page add Feature" 
-And hacer click derecho sobre la pagina "ES05 Ghost page add Feature" 
+And hacer click derecho sobre la pagina "ES04 Ghost page add Feature" 
 And seleccionar la opción Feature
-Then confirmar que la pagina "ES05 Ghost page add Feature" tiene la característica de feature activada
+Then confirmar que la pagina "ES04 Ghost page add Feature" tiene la característica de feature activada
 
 Escenario 05
 
