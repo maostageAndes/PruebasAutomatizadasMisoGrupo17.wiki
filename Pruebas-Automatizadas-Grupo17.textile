@@ -292,7 +292,7 @@ Then confirmó que la página "ES10 Ghost page" se ha duplicado con el nombre "E
 
 Escenario 12
 
-Scenario: Como usuario quiero crear un nuevo Tag con el name "Alerta" y publicarla
+Scenario: Como usuario quiero crear un nuevo Tag con el name "ES 12 tag" y publicarla
 
 Given navegar a la web admin de ghost
 When agregar  mi email en el login page
@@ -300,10 +300,10 @@ And agregar  mi password en el login page
 And hacer click en sign in
 And hago click en Tags
 And hago click en New tag
-And agregar el Name el título "Alerta"
+And agregar el Name el título "ES 12 tag"
 And hago click en el botón Save
 And hago click en el botón Tags
-Then confirmar que se ha creado un nuevo Tag llamado “Alerta”
+Then confirmar que se ha creado un nuevo Tag llamado “ES 12 tag”
 
 Escenario 13
 
