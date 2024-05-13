@@ -1,4 +1,4 @@
-- Funcionalidades bajos pruebas ghost(5.82) y kraken:
+- Funcionalidades bajos pruebas ghost(5.82) y kraken(3.6.2):
 
 | Funcionalidad  | Detalle |
 | Creación de Pagina  | como usuario logueado quiero poder crear una pagina desde las opciones que tiene ghost  |
