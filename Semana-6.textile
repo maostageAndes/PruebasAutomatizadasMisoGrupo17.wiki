@@ -29,6 +29,7 @@
 | Borrar Post  | como usuario logueado quiero poder eliminar un post en la pagina ghost  |
 | Borrar Tag  | como usuario logueado quiero poder eliminar un tag en la pagina de ghost  |
 | Editar en Sitio Web  | como usuario logueado quiero modificar el nombre desde la pagina de ghost  |
+
 - Modificaciones de Estrategias 1 y 2:
 
 1. Para esta entrega se va a ejecutar pruebas E2E con cypress para la regresión de dos versiones de ghost (5.82 y 3.42).
@@ -151,11 +152,6 @@ And encuentro la pagina "ES05 Ghost page add Feature"
 And hacer click derecho sobre la página "ES05 Ghost page add Feature" 
 And seleccionar Feature
 Then confirmar que la página "ES05 Ghost page add Feature" tiene la característica de feature activada
-
-
-
-
-
 
 Escenario 06
 
@@ -376,7 +372,6 @@ PROS y CONTRAS
 ResembleJS:
 
 Pros:
-Los primeros pasos son más sencillos que con BackstopJS.
 Flexible para usar con cualquier framework.
 Iguala la escala entre ambas imágenes.
 Permite definir cómo realizar la comparación entre ambas imágenes.
