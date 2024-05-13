@@ -1,19 +1,9 @@
 - Integrantes del grupo 17:
 
-| Nombre y apellido  | Correo electrónico |
-| Mauricio Castro | m.castror2@uniandes.edu.co |
-
-| Martin Flores  | r.floresa@uniandes.edu.co |
-
-| Ángel Camacho  | am.camachog1@uniandes.edu.co  |
-
-
-
-| First Header  | Second Header |
-| ------------- | m.castror2@uniandes.edu.co |
-| Content Cell  | r.floresa@uniandes.edu.co  |
-| Content Cell  | am.camachog1@uniandes.edu.co  |
-
+| Nombre y apellido | Correo electrónico |
+| Mauricio Castro. | m.castror2@uniandes.edu.co |
+| Martin Flores. | r.floresa@uniandes.edu.co |
+| Ángel Camacho. | am.camachog1@uniandes.edu.co |
 
 - Funcionalidades bajos pruebas:
 
