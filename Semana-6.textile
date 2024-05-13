@@ -1,10 +1,3 @@
-- Integrantes del grupo 17:
-
-| Nombre y apellido | Correo electrónico |
-| Mauricio Castro. | m.castror2@uniandes.edu.co |
-| Martin Flores. | r.floresa@uniandes.edu.co |
-| Ángel Camacho. | am.camachog1@uniandes.edu.co |
-
 - Funcionalidades bajos pruebas:
 
 | Funcionalidad  | Detalle |
@@ -25,11 +18,15 @@
 
 - Modificaciones de Estrategias 1 y 2:
 
-1. Para esta entrega se ha realizado modificaciones donde las pruebas a ejecutar de reconocimiento se han sustituido por pruebas E2E con cypress.
+1. Para esta entrega se va a ejecutar pruebas E2E con cypress para la regresión de dos versiones de ghost (5.82 y 3.42).
 
-3. Se ha añadido una nueva herramienta llamada Kraken por lo que implica una instalación y configuración de la herramienta.
+2. El propósito es comparar estas dos versiones realizando pruebas de regresión visual.
 
-4. No se ha visto impactado la planificación debido a que se sigue tomando los mismo valores para ambas estrategias con respecto a la semana pasada.
+3.  Para ello se va a modificar nuestros scripts de pruebas para la toma de screenshots durante su ejecución
+
+4. Para la toma de visualización se va a trabajar con dos herramientas llamadas ResembleJS y BackstopJS.
+
+5. No se ha visto impactado la planificación debido a que se sigue tomando los mismo valores para ambas estrategias con respecto a la semana pasada.
 
 
 - Escenarios:
@@ -363,28 +360,31 @@ Then confirmar que hay una pagina publicada con el title "ES01 Ghost page"
 
 PROS y CONTRAS
 
-Cypress
+ResembleJS:
 
 Pros:
-Más fuentes para consulta de información que facilita la curva de aprendizaje.
-Instalación más sencilla.
-interfaz gráfica que facilita la interacción con el framework.
-Cypress utiliza un navegador real para ejecutar sus pruebas por lo que nos proporciona resultados muy idénticos a los que podrían experimentar usuarios.
+Los primeros pasos son más sencillos que con BackstopJS.
+Flexible para usar con cualquier framework.
+Iguala la escala entre ambas imágenes.
+Permite definir cómo realizar la comparación entre ambas imágenes.
 
 Contras:
-Dificultad para encontrar los elementos en las páginas.
-Requiere de un ordenador bastante potente para poder ejecutarlo con fluidez.
-Necesidad de conocer JavaScript.
+Documentación incompleta, no ofrece una descripción de todas sus funcionalidades.
+Requiere validación de un humano.
+Esfuerzo adicional generando reporte de HTML.
+No tiene una integración sencilla con la herramienta de pruebas.
 
-Kraken
+BackstopJS:
 
 Pros:
-Más facilidad para encontrar elementos en la página.
-La visualización a nivel informativo de la posibilidad de ejecutar pruebas tanto en dispositivos móviles y web.
-Está estructurado con base a  gherkin y cucumber.
+Genera un reporte HTML de forma de automática y sobre todo mas completo que resemble.
+Cada uno de los escenarios a comparar tiene una sección independiente y definida de configuración.
+Permite su uso como una herramienta integrada dentro de una aplicación específica.
+Las rutas de las carpetas requeridas son fácilmente ajustables.
+Permite el uso de múltiples archivos de configuración.
+Se pueden usar diferentes viewports con tamaños personalizables.
+Permite ajustar valor del porcentaje de comparación para aprobar o fallar la prueba.
 
 Contras:
-Tutoriales desactualizados para instalación de framework y la propia herramienta kraken, se tuvo que recurrir a la poca experiencia de terceros para poder instalar esta herramienta.
-Pocas fuentes de información hace mas difícil la curva de aprendizaje y ejecución de las pruebas
-El despliegue de Ghost para cada prueba toma mucho tiempo.
-Hay sistemas operativos que no soportan la ejecución secuencial de features como windows
+No es amigable si se requiere modificar o crear un reporte personalizado.
+En cada ejecución se guarda las imágenes usadas incrementando considerablemente el tamaño de la carpeta de archivos.
