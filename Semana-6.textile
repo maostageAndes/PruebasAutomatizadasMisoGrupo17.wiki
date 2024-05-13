@@ -1,4 +1,6 @@
--ENLACE VIDEO ENTREGA SEMANA 6 https://drive.google.com/file/d/1Vih8aVIgyX-69xOODAsoddrdB76SR5Ro/view?usp=sharing
+-ENLACE VIDEO ENTREGA SEMANA 6 "https://drive.google.com/file/d/1Vih8aVIgyX-69xOODAsoddrdB76SR5Ro/view?
+usp=sharing":https://drive.google.com/file/d/1Vih8aVIgyX-69xOODAsoddrdB76SR5Ro/view?usp=sharing
+
 - Funcionalidades bajos pruebas ghost(5.82) y kraken(3.6.2):
 
 | Funcionalidad  | Detalle |
