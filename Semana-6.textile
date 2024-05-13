@@ -1,4 +1,4 @@
-- Funcionalidades bajos pruebas:
+- Funcionalidades bajos pruebas ghost(5.82) y kraken:
 
 | Funcionalidad  | Detalle |
 | Creación de Pagina  | como usuario logueado quiero poder crear una pagina desde las opciones que tiene ghost  |
@@ -16,13 +16,26 @@
 | Duplicar Post | como usuario logueado quiero poder duplicar un post que acabo de crear  |
 | Modificar acceso Post | como usuario logueado quiero poder modificar el estado de acceso del que tenia a uno diferente  |
 
+- Funcionalidades bajos pruebas ghost(3.42):
+
+| Funcionalidad  | Detalle |
+| Creación de Pagina  | como usuario logueado quiero poder crear una pagina desde las opciones que tiene ghost  |
+| Creación de Post  | como usuario logueado quiero poder crear un post desde las opciones que tiene ghost  |
+| Creación de Tag  | como usuario logueado quiero poder crear un tag desde las opciones que tiene ghost |
+| Editar Pagina  | como usuario logueado quiero poder modificar el titulo de una pagina previamente creada  |
+| Editar Post  | como usuario logueado quiero poder modificar el subtitulo de un post en la pagina ghost  |
+| Editar Tag  | como usuario logueado quiero poder modificar un el name de un tag en la pagina de ghost  |
+| Borrar Pagina  | como usuario logueado quiero poder eliminar una pagina previamente creada  |
+| Borrar Post  | como usuario logueado quiero poder eliminar un post en la pagina ghost  |
+| Borrar Tag  | como usuario logueado quiero poder eliminar un tag en la pagina de ghost  |
+| Editar en Sitio Web  | como usuario logueado quiero modificar el nombre desde la pagina de ghost  |
 - Modificaciones de Estrategias 1 y 2:
 
 1. Para esta entrega se va a ejecutar pruebas E2E con cypress para la regresión de dos versiones de ghost (5.82 y 3.42).
 
 2. El propósito es comparar estas dos versiones realizando pruebas de regresión visual.
 
-3.  Para ello se va a modificar nuestros scripts de pruebas para la toma de screenshots durante su ejecución
+3. Para ello se va a modificar nuestros scripts de pruebas para la toma de screenshots durante su ejecución
 
 4. Para la toma de visualización se va a trabajar con dos herramientas llamadas ResembleJS y BackstopJS.
 
@@ -370,6 +383,7 @@ Permite definir cómo realizar la comparación entre ambas imágenes.
 
 Contras:
 Documentación incompleta, no ofrece una descripción de todas sus funcionalidades.
+Difícil instalación e implementación
 Requiere validación de un humano.
 Esfuerzo adicional generando reporte de HTML.
 No tiene una integración sencilla con la herramienta de pruebas.
